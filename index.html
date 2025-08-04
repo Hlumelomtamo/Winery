@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wine Trail SA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Wine Trail SA</h1>
+    <input type="text" id="searchBar" placeholder="Search for wineries, wines..." />
+  </header>
+
+  <main>
+    <section class="featured">
+      <h2>Featured Wineries Near You</h2>
+      <div class="card-container">
+        <div class="card">
+          <img src="slanghoek.jpg" alt="Winery Image">
+          <h3>Slanghoek Cellar</h3>
+          <p>4.6 | Rawsonville</p>
+          <button onclick="bookNow('Slanghoek Cellar')">Book Tasting</button>
+        </div>
+        <div class="card">
+          <img src="de wet.jpg" alt="WinE Image">
+          <h3>De Wet Cellar</h3>
+          <p>4.8 | Worcester</p>
+          <button onclick="bookNow('De Wet Cellar')">Book Tasting</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>2025 Wine Trail SA | Explore. Taste. Discover.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
